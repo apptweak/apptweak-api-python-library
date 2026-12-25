@@ -3,7 +3,7 @@
 ## push to pypi
 1. create the dist code `python3 setup.py sdist bdist_wheel`
 2. Install twine `pip3 install twine --user`
-3. Upload to pipy `twine upload dist/*`
+3. Upload to PyPI `twine upload dist/*`
 For each upload, the num version should be unique !
 change the version in the setup.py file
 
@@ -17,13 +17,13 @@ Contains all the global variables
 contains every end-point
 
 ### ios.py
-Redifine Ios specific end-point behaviour
+Redefine Ios specific end-point behaviour
 
 ### android.py
-Redifine Android specific end-point behaviour
+Redefine Android specific end-point behaviour
 
 ### ressource.py
-Make the actual fetch and verify some parmas
+Make the actual fetch and verify some params
 
 ## install package locally
 ```bash
